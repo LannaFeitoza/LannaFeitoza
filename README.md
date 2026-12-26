@@ -1,6 +1,6 @@
 # Olá, meu nome é Lanna Feitoza! 👋
 
-### Sou bacharel em Engenharia de Software pela FUCAPI e busco uma oportunidade em TI.
+### Sou bacharel em Engenharia de Software pela FUCAPI e busco uma oportunidade em desenvolvimento de software.
 
 **Tecnologias:** C (principal), Python, Java, HTML, CSS, JavaScript, Git e Arduino.
 
